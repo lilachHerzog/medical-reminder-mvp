@@ -60,7 +60,7 @@ Medical Reminder tracks your upcoming medical visits and sends persistent remind
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/medical-reminder-mvp.git
+git clone https://github.com/lilachHerzog/medical-reminder-mvp.git
 cd medical-reminder-mvp
 
 # Copy environment file
